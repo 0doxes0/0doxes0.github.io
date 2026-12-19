@@ -215,7 +215,7 @@ const fragmentShaderSource = `
         // --- Visual Tuning Knobs ---
         float warpStrength = 0.05;    // Fluid distortion intensity
         float cloudScale = 0.35;       // Texture tiling scale
-        float brightness = 0.5;       // Global color multiplier
+        float brightness = 1.1;       // Global color multiplier
         // ---------------------------
 
         vec2 st = gl_FragCoord.xy / u_resolution.xy;

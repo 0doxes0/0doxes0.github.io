@@ -178,7 +178,7 @@ body::before {
 
 /* 可选:给视频一个轻微的色彩调整,保持跟整站一致的调性 */
 .hero-media video {
-  filter: saturate(1.05) contrast(1) brightness(0.97);
+  filter: saturate(1.05) contrast(0.9) brightness(1.15);
 }
 
 /* 媒体上的 aurora 光+暗角+向下渐隐到背景 */
